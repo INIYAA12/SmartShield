@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartShield - Register</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-indigo-900 via-purple-900 to-gray-900 min-h-screen text-white">
+
+<!-- Navbar -->
+<nav class="bg-white/10 backdrop-blur-md p-4 flex justify-between items-center border-b border-white/20">
+  <h2 class="text-xl font-bold tracking-wide">SmartShield</h2>
+  <div class="space-x-6">
+    <a href="index.html" class="hover:text-purple-300">Home</a>
+    <a href="dashboard.html" class="hover:text-purple-300">Dashboard</a>
+  </div>
+</nav>
+
+<!-- Container -->
+<div class="flex justify-center items-center min-h-[85vh]">
+
+  <!-- Glass Card -->
+  <div class="bg-white/10 backdrop-blur-xl border border-white/20 shadow-2xl rounded-2xl p-8 w-96 text-white">
+
+    <h2 class="text-2xl font-bold mb-6 text-center">Register</h2>
+
+    <!-- Name -->
+    <input type="text" placeholder="Name"
+      class="w-full mb-4 p-3 rounded-lg bg-white/20 placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-purple-400">
+
+    <!-- Phone -->
+    <input type="number" placeholder="Phone Number"
+      class="w-full mb-4 p-3 rounded-lg bg-white/20 placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-purple-400">
+
+    <!-- City -->
+    <select
+      class="w-full mb-4 p-3 rounded-lg bg-white/20 text-white focus:outline-none focus:ring-2 focus:ring-purple-400">
+      <option class="text-black">Select City</option>
+      <option class="text-black">Chennai</option>
+      <option class="text-black">Bangalore</option>
+    </select>
+
+    <!-- Work -->
+    <select
+      class="w-full mb-6 p-3 rounded-lg bg-white/20 text-white focus:outline-none focus:ring-2 focus:ring-purple-400">
+      <option class="text-black">Work Type</option>
+      <option class="text-black">Food Delivery</option>
+      <option class="text-black">Grocery</option>
+    </select>
+
+    <!-- Button -->
+    <button 
+      onclick="goToDashboard()"
+      class="w-full bg-gradient-to-r from-purple-500 to-pink-500 p-3 rounded-lg font-semibold hover:scale-105 transition">
+      Continue
+    </button>
+
+  </div>
+
+</div>
+
+<script>
+function goToDashboard(){
+  window.location.href = "dashboard.html";
+}
+</script>
+
+</body>
+</html>
