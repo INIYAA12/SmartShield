@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartShield - Dashboard</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-indigo-900 via-purple-900 to-gray-900 min-h-screen text-white">
+
+<!-- Navbar -->
+<nav class="bg-white/10 backdrop-blur-md border-b border-white/20 p-4 flex justify-between items-center">
+  <h2 class="text-xl font-bold tracking-wide">SmartShield</h2>
+  <div class="space-x-6">
+    <a href="index.html" class="hover:text-purple-300">Home</a>
+  </div>
+</nav>
+
+<!-- Container -->
+<div class="p-6 max-w-6xl mx-auto">
+
+  <h2 class="text-3xl font-bold mb-8 text-center">Worker Dashboard</h2>
+
+  <!-- Grid -->
+  <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+
+    <!-- Premium -->
+    <div class="bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-2xl shadow-xl text-center hover:scale-105 transition">
+      <h3 class="text-lg font-semibold mb-2">Weekly Premium</h3>
+      <p class="text-3xl font-bold text-purple-300">₹40</p>
+    </div>
+
+    <!-- Status -->
+    <div class="bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-2xl shadow-xl text-center hover:scale-105 transition">
+      <h3 class="text-lg font-semibold mb-2">Coverage Status</h3>
+      <p class="text-3xl font-bold text-green-400">Active</p>
+    </div>
+
+    <!-- Earnings -->
+    <div class="bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-2xl shadow-xl text-center hover:scale-105 transition">
+      <h3 class="text-lg font-semibold mb-2">Protected Earnings</h3>
+      <p id="earnings" class="text-3xl font-bold text-pink-400">₹1200</p>
+    </div>
+
+    <!-- Claim -->
+    <div class="bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-2xl shadow-xl text-center hover:scale-105 transition">
+      <h3 class="text-lg font-semibold mb-2">Claim Status</h3>
+      <p id="status" class="mb-4 text-gray-300">No Claims Yet</p>
+
+      <button 
+        onclick="trigger()"
+        class="bg-gradient-to-r from-purple-500 to-pink-500 px-4 py-2 rounded-lg font-semibold hover:scale-105 transition">
+        Simulate Rain
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+let current = 1200;
+
+function trigger(){
+  document.getElementById("status").innerText = "Rain Detected 🌧️ Claim Credited!";
+  current += 200;
+  document.getElementById("earnings").innerText = "₹" + current;
+}
+</script>
+
+</body>
+</html>
